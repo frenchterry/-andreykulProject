@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_light">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center">
+
+        <Button
+            android:id="@+id/themeButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🌙 Тёмная тема"
+            android:textAllCaps="false"
+            android:textSize="15sp"
+            android:textColor="#1C2B4A"
+            android:background="@drawable/game_button"
+            android:layout_gravity="end"
+            android:layout_marginBottom="18dp" />
+
+        <LinearLayout
+            android:id="@+id/startScreen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <TextView
+                android:id="@+id/mainTitleText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🎮 QUIZ LAND"
+                android:textSize="38sp"
+                android:textStyle="bold"
+                android:textColor="#1C2B4A"
+                android:gravity="center"
+                android:layout_marginTop="15dp" />
+
+            <TextView
+                android:id="@+id/mainSubtitleText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Выбери арену знаний и набери максимум звёзд!"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#52627A"
+                android:gravity="center"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="26dp" />
+
+            <LinearLayout
+                android:id="@+id/menuCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/game_card"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:id="@+id/categoryTitleText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="✨ Выбор темы"
+                    android:textSize="24sp"
+                    android:textStyle="bold"
+                    android:textColor="#1C2B4A"
+                    android:gravity="center"
+                    android:layout_marginBottom="16dp" />
+
+                <Button
+                    android:id="@+id/geographyButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:text="🌍 География"
+                    android:textSize="21sp"
+                    android:textStyle="bold"
+                    android:textAllCaps="false"
+                    android:textColor="#1C2B4A"
+                    android:background="@drawable/game_button"
+                    android:layout_marginBottom="14dp" />
+
+                <Button
+                    android:id="@+id/techButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:text="💻 Техника"
+                    android:textSize="21sp"
+                    android:textStyle="bold"
+                    android:textAllCaps="false"
+                    android:textColor="#1C2B4A"
+                    android:background="@drawable/game_button"
+                    android:layout_marginBottom="14dp" />
+
+                <Button
+                    android:id="@+id/sportButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="70dp"
+                    android:text="⚽ Спорт"
+                    android:textSize="21sp"
+                    android:textStyle="bold"
+                    android:textAllCaps="false"
+                    android:textColor="#1C2B4A"
+                    android:background="@drawable/game_button" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/quizScreen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <TextView
+                android:id="@+id/quizTitleText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🌍 География"
+                android:textSize="30sp"
+                android:textStyle="bold"
+                android:textColor="#1C2B4A"
+                android:gravity="center"
+                android:layout_marginTop="10dp" />
+
+            <TextView
+                android:id="@+id/progressText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Раунд 1 / 5"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textColor="#52627A"
+                android:gravity="center"
+                android:layout_marginTop="8dp" />
+
+            <TextView
+                android:id="@+id/starsText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="⭐☆☆☆☆"
+                android:textSize="28sp"
+                android:gravity="center"
+                android:layout_marginTop="8dp"
+                android:layout_marginBottom="18dp" />
+
+            <LinearLayout
+                android:id="@+id/questionCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/game_card"
+                android:padding="24dp"
+                android:layout_marginBottom="20dp">
+
+                <TextView
+                    android:id="@+id/questionText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Вопрос"
+                    android:textSize="23sp"
+                    android:textStyle="bold"
+                    android:textColor="#1C1C1C"
+                    android:gravity="center" />
+
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/answerButton1"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="Ответ 1"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:textColor="#1C2B4A"
+                android:background="@drawable/game_button"
+                android:layout_marginBottom="12dp" />
+
+            <Button
+                android:id="@+id/answerButton2"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="Ответ 2"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:textColor="#1C2B4A"
+                android:background="@drawable/game_button"
+                android:layout_marginBottom="12dp" />
+
+            <Button
+                android:id="@+id/answerButton3"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="Ответ 3"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:textColor="#1C2B4A"
+                android:background="@drawable/game_button"
+                android:layout_marginBottom="12dp" />
+
+            <Button
+                android:id="@+id/answerButton4"
+                android:layout_width="match_parent"
+                android:layout_height="64dp"
+                android:text="Ответ 4"
+                android:textSize="17sp"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:textColor="#1C2B4A"
+                android:background="@drawable/game_button"
+                android:layout_marginBottom="18dp" />
+
+            <TextView
+                android:id="@+id/scoreText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Очки: 0"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#1C2B4A"
+                android:gravity="center" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/resultScreen"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:gravity="center">
+
+            <LinearLayout
+                android:id="@+id/resultCard"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/game_card"
+                android:orientation="vertical"
+                android:padding="24dp"
+                android:layout_marginTop="40dp">
+
+                <TextView
+                    android:id="@+id/resultEmojiText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="🏆"
+                    android:textSize="76sp"
+                    android:gravity="center" />
+
+                <TextView
+                    android:id="@+id/resultTitleText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Победа!"
+                    android:textSize="32sp"
+                    android:textStyle="bold"
+                    android:textColor="#1C2B4A"
+                    android:gravity="center"
+                    android:layout_marginTop="8dp" />
+
+                <TextView
+                    android:id="@+id/resultScoreText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Твой результат: 5 из 5"
+                    android:textSize="22sp"
+                    android:textStyle="bold"
+                    android:textColor="#1C2B4A"
+                    android:gravity="center"
+                    android:layout_marginTop="14dp" />
+
+                <TextView
+                    android:id="@+id/resultStarsText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="⭐⭐⭐⭐⭐"
+                    android:textSize="31sp"
+                    android:gravity="center"
+                    android:layout_marginTop="12dp" />
+
+                <TextView
+                    android:id="@+id/resultMessageText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Отличный результат!"
+                    android:textSize="17sp"
+                    android:textStyle="bold"
+                    android:textColor="#52627A"
+                    android:gravity="center"
+                    android:layout_marginTop="16dp"
+                    android:layout_marginBottom="24dp" />
+
+                <Button
+                    android:id="@+id/backToMenuButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="64dp"
+                    android:text="🔁 В меню"
+                    android:textSize="19sp"
+                    android:textStyle="bold"
+                    android:textAllCaps="false"
+                    android:textColor="#1C2B4A"
+                    android:background="@drawable/game_button" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</ScrollView>
